@@ -19,7 +19,7 @@ This project presents an interactive IPL analytics dashboard built using Power B
 
 ## Dashboard Preview
 
-![IPL Dashboard](ipl-dashboard-2025.png)
+![IPL Dashboard](ipl_dashboard.png)
 
 ## Developed By
 
